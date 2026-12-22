@@ -6,13 +6,7 @@ Chope Your Kopi First is a web app for ordering Singapore coffee and tea before 
 
 **Made with:** Lovable (web app builder), a phone-friendly web page, a demo checkout, and demo order tracking with a pickup QR code.
 
-## Watch the demo
-
-A 78 second video walks through the whole app, with a voice-over, captions and a presenter.
-
-- [Watch the video](Chope_Your_Kopi_First_Demo.mp4) (`Chope_Your_Kopi_First_Demo.mp4`)
-- [Read the captions](Chope_Your_Kopi_First_captions.srt) (`Chope_Your_Kopi_First_captions.srt`)
-- [Read the transcript](Chope_Your_Kopi_First_transcript.txt) (`Chope_Your_Kopi_First_transcript.txt`)
+<iframe title="vimeo-player" src="https://player.vimeo.com/video/1257231064?h=49549df1b5" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
 
 <video src="Chope_Your_Kopi_First_Demo.mp4" controls width="720"></video>
 
