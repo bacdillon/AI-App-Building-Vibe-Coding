@@ -5,14 +5,10 @@
 Chope Your Kopi First is a web app for ordering Singapore coffee and tea before you get to the shop. You pick your drink on your phone, pay, and collect it without joining the queue. It was built on Lovable, a tool that builds apps from written instructions.
 
 **Made with:** Lovable (web app builder), a phone-friendly web page, a demo checkout, and demo order tracking with a pickup QR code.
+
 <a href="https://vimeo.com/1257231064?fl=pl&fe=cm">
   <img src="https://raw.githubusercontent.com/bacdillon/AI-App-Building-Vibe-Coding/refs/heads/main/Chope%20your%20kopi%20first/Chope_Your_Kopi_First_poster.png" alt="Watch the Chope Your Kopi First demo video" width="720">
 </a>
-
-
-<video src="Chope_Your_Kopi_First_Demo.mp4" controls width="720"></video>
-
-The video follows the steps below in the same order. It shows the home screen, drink choices, demo checkout, order tracking and pickup QR code.
 
 ## What problem does it solve?
 
@@ -65,13 +61,6 @@ The video does not show how the app stores data or handles real payments.
 - Choosing sweetness, milk and size on screen can mean fewer mistakes at the counter.
 - Customers can see when their drink is ready.
 - Repeat customers can reorder in one tap.
-
-## Skills shown
-
-- Designing an easy phone ordering experience.
-- Building a working app prototype on Lovable.
-- Turning local drink choices into simple options.
-- Designing checkout, order tracking and pickup.
 
 ## Ideas for the future
 
