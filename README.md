@@ -1,1 +1,1 @@
-# AI-App-Building-Vibe-Coding-
+# AI App Building (Vibe Coding)
