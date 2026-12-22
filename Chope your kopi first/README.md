@@ -6,7 +6,7 @@ Chope Your Kopi First is a web app for ordering Singapore coffee and tea before 
 
 **Made with:** Lovable (web app builder), a phone-friendly web page, a demo checkout, and demo order tracking with a pickup QR code.
 
-<iframe src="https://player.vimeo.com/video/1255420619?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" title="Medical Equipment Maintenance & Calibration"></iframe>
+<iframe src="https://player.vimeo.com/video/YOUR_VIMEO_ID?title=0&byline=0&portrait=0&badge=0&autopause=0&player_id=0&app_id=58479" allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" title="Chope Your Kopi First Demo"></iframe>
 
 
 <video src="Chope_Your_Kopi_First_Demo.mp4" controls width="720"></video>
